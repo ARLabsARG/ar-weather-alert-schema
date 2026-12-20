@@ -1,0 +1,25 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ecoaviso.com.ar/schemas/alert.schema.json",
+  "title": "WeatherAlert",
+  "type": "object",
+  "required": ["id", "event", "severity", "region", "issuedAt"],
+  "properties": {
+    "id": { "type": "string" },
+    "source": { "type": "string", "description": "Agency or community source" },
+    "event": { "type": "string", "description": "storm, flood, hail, wind, infrastructure" },
+    "severity": { "type": "string", "enum": ["info", "watch", "warning", "emergency"] },
+    "region": { "type": "string" },
+    "issuedAt": { "type": "string", "format": "date-time" },
+    "expiresAt": { "type": "string", "format": "date-time" },
+    "coordinates": {
+      "type": "object",
+      "properties": {
+        "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+        "lng": { "type": "number", "minimum": -180, "maximum": 180 }
+      },
+      "required": ["lat", "lng"]
+    },
+    "summary": { "type": "string" }
+  }
+}

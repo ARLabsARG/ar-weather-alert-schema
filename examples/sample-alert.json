@@ -1,0 +1,13 @@
+﻿{
+  "id": "ar-chaco-2026-0001",
+  "source": "community-verified",
+  "event": "flood",
+  "severity": "warning",
+  "region": "Chaco, Argentina",
+  "issuedAt": "2026-12-20T14:00:00-03:00",
+  "coordinates": {
+    "lat": -25.947,
+    "lng": -60.619
+  },
+  "summary": "Localized flooding reported following heavy precipitation."
+}
