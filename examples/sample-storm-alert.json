@@ -1,0 +1,14 @@
+﻿{
+  "id": "ar-smn-2026-0142",
+  "source": "official-agency-normalized",
+  "event": "storm",
+  "severity": "emergency",
+  "region": "Resistencia, Chaco, Argentina",
+  "issuedAt": "2026-12-20T16:30:00-03:00",
+  "expiresAt": "2026-12-20T22:00:00-03:00",
+  "coordinates": {
+    "lat": -27.451,
+    "lng": -58.986
+  },
+  "summary": "Severe convective storm with intense rainfall and wind gusts exceeding 85 km/h."
+}
